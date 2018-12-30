@@ -1,5 +1,8 @@
 > blahblah
 
+- Adjacency-Matrix
+- Adjacency-List
+
 # Search Algorithm
 
 ## Dijkstra 
