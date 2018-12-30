@@ -1,7 +1,7 @@
 # OverView
 
-- [**Summary**](/Summary)
-- [**Getting Started**](/Getting started)
+- [**Summary**](./Summary)
+- [**Getting Started**](<./Getting started>)
 
 # Data-Structures
 
