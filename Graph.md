@@ -90,7 +90,7 @@ Then, this graph would be like this. [Image 1]
 
 
 
-### Next, Let's delete Edge 'G' to 'A'.
+#### Next, Let's delete Edge 'G' to 'A'.
 
 ```js
 // Remove edge in graph.
@@ -106,7 +106,7 @@ graph.vertexSize : 7
 graph.edgeSize : 10
 ```
 
-### Next, Let's delete Vertex 'G'. Then, All edges that contains 'G' will be deleted also.
+#### Next, Let's delete Vertex 'G'. Then, All edges that contains 'G' will be deleted also.
 
 ```js
 // Remove vertex in graph, and also remove edges contains that vertex.
