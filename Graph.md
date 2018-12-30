@@ -31,33 +31,33 @@
 ## Methods
 
 #### `addVertex(key)`
-blahblah
+ blahblah
 #### `removeVertex(key)`
-> blahblah
+ blahblah
 #### `hasVertex(key)`
-> blahblah
-- `getVertex(key)`
-> Return `Graph.Vertex` that has `key` as its key.
-- `addEdge(key1, key2, weight)`
-> Add edge (`key1` -> `key2`) that has `weight` as its weight.
-- `removeEdge(key1, key2)`
-> Remove edge (`key1` -> `key2`)
-- `hasEdge(key1, key2)`
-> Return `Graph.Edge` (`key1` -> `key2`)
-- `updateEdgeWeight(key1, key2, newWeight)`
-> Update edge(`key1`->`key2`)'s weight.
-- `getWeight(key1, key2)`
-> Return weight of edge(`key1` -> `key2`).
-- `getNeighborsOf(key)`
-> Return `Iterator` of `Graph.Vertex` around `key`
-- `getDistance(key1, key2)`
-> Return distance between two vertexes.
-- `getPath(key1, key2)`
-> Return `Array` of path between two vertexes.
-- `getVertexIterator()`
-> Return `Iterator` of `Graph.Vertex` in this graph.
-- `getEdgeIterator()`
-> Return `Iterator` of `Graph.Edge` in this graph.
+ blahblah
+#### `getVertex(key)`
+ Return `Graph.Vertex` that has `key` as its key.
+#### `addEdge(key1, key2, weight)`
+ Add edge (`key1` -> `key2`) that has `weight` as its weight.
+#### `removeEdge(key1, key2)`
+ Remove edge (`key1` -> `key2`)
+#### `hasEdge(key1, key2)`
+ Return `Graph.Edge` (`key1` -> `key2`)
+#### `updateEdgeWeight(key1, key2, newWeight)`
+ Update edge(`key1`->`key2`)'s weight.
+#### `getWeight(key1, key2)`
+ Return weight of edge(`key1` -> `key2`).
+#### `getNeighborsOf(key)`
+ Return `Iterator` of `Graph.Vertex` around `key`
+#### `getDistance(key1, key2)`
+ Return distance between two vertexes.
+#### `getPath(key1, key2)`
+ Return `Array` of path between two vertexes.
+#### `getVertexIterator()`
+ Return `Iterator` of `Graph.Vertex` in this graph.
+#### `getEdgeIterator()`
+ Return `Iterator` of `Graph.Edge` in this graph.
 
 ## Inner classes
 
