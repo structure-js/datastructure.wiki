@@ -1,6 +1,4 @@
 # Summary
-
-# datastructure
 > datastructure is a library of data structures available in JavaScript.
 
 ### Overview
