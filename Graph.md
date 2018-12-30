@@ -6,13 +6,18 @@
 
 # Search Algorithm
 
-### Dijkstra 
+### **Dijkstra**
+
+> cannot include negative weights.  
+O(E) ≤ O(V<sup>2</sup>)
 
 - queue  O(V<sup>2</sup>)
 
-- Min-Heap O(_E log V_)
+- Min-Heap O(_ElogV_)
 
-### Bellman-Ford 
+### **Bellman-Ford** (O(VE))
+
+> can include negative weights.
 
 # Example
 
