@@ -143,6 +143,8 @@ graph.vertexSize : 7
 graph.edgeSize : 10
 ```
 
+Then, this graph would be like this. [Image 2, 3]
+
 ### Next, Let's delete Vertex 'G'. Then, All edges that contains 'G' will be deleted also.
 
 ```js
@@ -160,6 +162,8 @@ console.log("graph.edgeSize : " + graph.edgeSize);
 graph.vertexSize : 6
 graph.edgeSize : 8
 ```
+
+Then, this graph would be like this. [Image 4, 5]
 
 ### Next, Let's get distance and path between two vertexes.  
 
