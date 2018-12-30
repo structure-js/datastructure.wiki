@@ -9,7 +9,6 @@
 ### **Dijkstra**
 
 > cannot include negative weights.  
-O(E) ≤ O(V<sup>2</sup>)
 
 - queue  O(V<sup>2</sup>)
 
@@ -18,6 +17,9 @@ O(E) ≤ O(V<sup>2</sup>)
 ### **Bellman-Ford** (O(VE))
 
 > can include negative weights.
+
+
+```* O(E) ≤ O(V<sup>2</sup>)```
 
 # Example
 
