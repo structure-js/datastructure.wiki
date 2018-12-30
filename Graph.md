@@ -93,6 +93,8 @@ Then, this graph would be like this. [Image 1]
 Next, Let's delete Edge 'G' to 'A'.
 
 ```js
+// Remove edge in graph.
+// Graph.removeEdge(key1, key2)
 graph.removeEdge('G', 'A');
 
 console.log("graph.vertexSize : " + graph.vertexSize);
@@ -107,6 +109,8 @@ graph.edgeSize : 10
 Next, Let's delete Vertex 'G'. Then, All edges that contains 'G' will be deleted also.
 
 ```js
+// Remove vertex in graph, and also remove edges contains that vertex.
+// Graph.removeVertex(key)
 graph.removeVertex('G');
 
 console.log("graph.vertexSize : " + graph.vertexSize);
@@ -117,4 +121,39 @@ console.log("graph.edgeSize : " + graph.edgeSize);
 graph.vertexSize : 6
 graph.edgeSize : 8
 ```
+
+Next, Let's get distance and path between two vertexes.
+
+```js
+// return distance between two vertexes.
+// Graph.getDistance(key1, key2)
+console.log("graph.getDistance('A', 'A') : " + graph.getDistance('A', 'A'));
+console.log("graph.getDistance('A', 'B') : " + graph.getDistance('A', 'B'));
+console.log("graph.getDistance('A', 'E') : " + graph.getDistance('A', 'E'));
+console.log("graph.getDistance('E', 'A') : " + graph.getDistance('E', 'A'));
+console.log("graph.getDistance('F', 'A') : " + graph.getDistance('F', 'A'));
+    
+// return path between two vertexes.
+// Graph.getPath(key1, key2)
+console.log("graph.getPath('A', 'A') : " + graph.getPath('A', 'A'));
+console.log("graph.getPath('A', 'B') : " + graph.getPath('A', 'B'));
+console.log("graph.getPath('A', 'E') : " + graph.getPath('A', 'E'));
+console.log("graph.getPath('E', 'A') : " + graph.getPath('E', 'A'));
+console.log("graph.getPath('F', 'A') : " + graph.getPath('F', 'A'));
+```
+
+```
+graph.getDistance('A', 'A') : 0
+graph.getDistance('A', 'B') : 1
+graph.getDistance('A', 'E') : 4
+graph.getDistance('E', 'A') : 9007199254740991
+graph.getDistance('F', 'A') : 9007199254740991
+graph.getPath('A', 'A') : A
+graph.getPath('A', 'B') : A,B
+graph.getPath('A', 'E') : A,C,E
+graph.getPath('E', 'A') : 
+graph.getPath('F', 'A') : 
+```
+
+`9007199254740991` is Number.MAX_SAFE_INTEGER (in my test environment).
 
