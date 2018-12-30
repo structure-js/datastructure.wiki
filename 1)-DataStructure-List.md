@@ -1,4 +1,4 @@
-- [List](1.1\) List)
+- [**List**](1.1] List)
 > blahblahblah
 - [**Stack**]
 > blahblahblah
