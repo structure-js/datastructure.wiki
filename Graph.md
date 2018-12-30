@@ -136,6 +136,8 @@ console.log("graph.vertexSize : " + graph.vertexSize);
 console.log("graph.edgeSize : " + graph.edgeSize);
 ```
 
+#### result
+
 ```
 graph.vertexSize : 7
 graph.edgeSize : 10
@@ -151,6 +153,8 @@ graph.removeVertex('G');
 console.log("graph.vertexSize : " + graph.vertexSize);
 console.log("graph.edgeSize : " + graph.edgeSize);
 ```
+
+#### result
 
 ```
 graph.vertexSize : 6
@@ -178,6 +182,8 @@ console.log("graph.getPath('A', 'E') : " + graph.getPath('A', 'E'));
 console.log("graph.getPath('E', 'A') : " + graph.getPath('E', 'A'));
 console.log("graph.getPath('F', 'A') : " + graph.getPath('F', 'A'));
 ```
+
+#### result
 
 ```
 graph.getDistance('A', 'A') : 0
@@ -222,6 +228,8 @@ console.log("graph.getPath('A', 'E') : " + graph.getPath('A', 'E'));
 console.log("graph.getPath('E', 'A') : " + graph.getPath('E', 'A'));
 console.log("graph.getPath('F', 'A') : " + graph.getPath('F', 'A'));
 ```
+
+#### result
 
 ```
 graph.getDistance('A', 'A') : 0
