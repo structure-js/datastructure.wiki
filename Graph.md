@@ -30,8 +30,8 @@
 
 ## Methods
 
-- addVertex(key)
-> blahblah
+> addVertex(key)
+>> blahblah
 - removeVertex(key)
 > blahblah
 - hasVertex(key)
