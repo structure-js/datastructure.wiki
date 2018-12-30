@@ -12,7 +12,7 @@
 > blahblahblah
 - [**MinHeap**](<1.7) MinHeap>)
 > blahblahblah
-- [**PriorityQueu**](<1.8) PriorityQueu>)
+- [**PriorityQueue**](<1.8) PriorityQueue>)
 > blahblahblahe
 - [**Tree**](<1.9) Tree>)
 > blahblahblah
