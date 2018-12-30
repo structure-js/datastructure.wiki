@@ -1,4 +1,4 @@
-- [**BinarySearchTree**](2_1.-BinarySearchTree)
+- [**BinarySearchTree**](_1.-BinarySearchTree)
 > blahblahblah
 - **BTree**
 > blahblahblah
