@@ -1,6 +1,6 @@
 > UndirectedGraph is a bi-directional graph. 
 
-- Adjacency-Matrix
+- ~~Adjacency-Matrix~~
 
 - **Adjacency-List**
 
