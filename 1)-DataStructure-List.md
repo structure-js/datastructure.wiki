@@ -1,10 +1,10 @@
-- [**List**](1.1%29 List)
+- [**List**]<1.1) List>
 > blahblahblah
 - [**Stack**]
 > blahblahblah
 - [**Queue**]
 > blahblahblah
-- [**Deque**](1.4%29 Deque)
+- [**Deque**]<1.4) Deque>
 > blahblahblah
 - [**Heap**]
 > blahblahblah
