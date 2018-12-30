@@ -1,26 +1,26 @@
 - [**List**](<1.1) List>)
 > blahblahblah
-- [**Stack**]
+- [**Stack**](<1.2) Stack>)
 > blahblahblah
-- [**Queue**]
+- [**Queue**](<1.3) Queue>)
 > blahblahblah
 - [**Deque**](<1.4) Deque>)
 > blahblahblah
-- [**Heap**]
+- [**Heap**](<1.5) Heap>)
 > blahblahblah
-- [**MaxHeap**]
+- [**MaxHeap**](<1.6) MaxHeap>)
 > blahblahblah
-- [**MinHeap**]
+- [**MinHeap**](<1.7) MinHeap>)
 > blahblahblah
-- [**PriorityQueu**]
+- [**PriorityQueu**](<1.8) PriorityQueu>)
 > blahblahblahe
-- [**Tree**]
+- [**Tree**](<1.9) Tree>)
 > blahblahblah
-- [**BinarySearchTree**](_1.-BinarySearchTree)
+- [**BinarySearchTree**](<1.10) BinarySearchTree>)
 > blahblahblah
-- [**BTree**]
+- [**BTree**](<1.11) BTree>)
 > blahblahblah
-- [**Graph**]
+- [**Graph**](<1.12) Graph>)
 > blahblahblah
-- [**UndirectedGraph**]
+- [**UndirectedGraph**](<1.13) UndirectedGraph>)
 > blahblahblah
