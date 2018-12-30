@@ -31,7 +31,7 @@
 ## Methods
 
 #### `addVertex(key)`
- blahblah
+&emsp; blahblah
 #### `removeVertex(key)`
  blahblah
 #### `hasVertex(key)`
