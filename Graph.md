@@ -69,7 +69,9 @@
 
 #### Let's install `@structure-js/datastructure` npm-package.
 
-```npm i @structure-js/datastructure```
+```
+npm i @structure-js/datastructure
+```
 
 ```js
 // Import @structure-js/datastructure's Graph
@@ -111,6 +113,8 @@ graph.addEdge('G', 'B', 2);
 console.log("graph.vertexSize : " + graph.vertexSize);
 console.log("graph.edgeSize : " + graph.edgeSize);
 ```
+
+#### result
 
 ```
 graph.vertexSize : 7
