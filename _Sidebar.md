@@ -9,7 +9,7 @@
 - [**Stack**](./Stack)
 - [**Queue**](./Queue)
 - [**Deque**](./Deque)
-- [**Heap**]./Heap)
+- [**Heap**](./Heap)
 - [**MaxHeap**](./MaxHeap)
 - [**MinHeap**](./MinHeap)
 - [**PriorityQueue**](./PriorityQueue)
