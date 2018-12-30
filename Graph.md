@@ -67,6 +67,10 @@
 
 # Example
 
+#### Let's install `@structure-js/datastructure` npm-package.
+
+```npm i @structure-js/datastructure```
+
 ```js
 // Import @structure-js/datastructure's Graph
 let Graph = require('@structure-js/datastructure').Graph;
