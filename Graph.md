@@ -31,33 +31,33 @@
 ## Methods
 
 #### `addVertex(key)`
-&emsp; blahblah
+&emsp; Add vertex to graph that has `key` as its key.
 #### `removeVertex(key)`
- blahblah
+&emsp; Remove vertex from graph that has `key` as its key.
 #### `hasVertex(key)`
- blahblah
+&emsp; Return whether graph has vertex that has `key` as its key.
 #### `getVertex(key)`
- Return `Graph.Vertex` that has `key` as its key.
+&emsp;  Return `Graph.Vertex` that has `key` as its key.
 #### `addEdge(key1, key2, weight)`
- Add edge (`key1` -> `key2`) that has `weight` as its weight.
+&emsp;  Add edge (`key1` -> `key2`) that has `weight` as its weight.
 #### `removeEdge(key1, key2)`
- Remove edge (`key1` -> `key2`)
+&emsp;  Remove edge (`key1` -> `key2`)
 #### `hasEdge(key1, key2)`
- Return `Graph.Edge` (`key1` -> `key2`)
+&emsp;  Return `Graph.Edge` (`key1` -> `key2`)
 #### `updateEdgeWeight(key1, key2, newWeight)`
- Update edge(`key1`->`key2`)'s weight.
+&emsp;  Update edge(`key1`->`key2`)'s weight.
 #### `getWeight(key1, key2)`
- Return weight of edge(`key1` -> `key2`).
+&emsp;  Return weight of edge(`key1` -> `key2`).
 #### `getNeighborsOf(key)`
- Return `Iterator` of `Graph.Vertex` around `key`
+&emsp;  Return `Iterator` of `Graph.Vertex` around `key`
 #### `getDistance(key1, key2)`
- Return distance between two vertexes.
+&emsp;  Return distance between two vertexes.
 #### `getPath(key1, key2)`
- Return `Array` of path between two vertexes.
+&emsp;  Return `Array` of path between two vertexes.
 #### `getVertexIterator()`
- Return `Iterator` of `Graph.Vertex` in this graph.
+&emsp;  Return `Iterator` of `Graph.Vertex` in this graph.
 #### `getEdgeIterator()`
- Return `Iterator` of `Graph.Edge` in this graph.
+&emsp;  Return `Iterator` of `Graph.Edge` in this graph.
 
 ## Inner classes
 
