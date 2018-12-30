@@ -67,7 +67,7 @@
 
 # Example
 
-#### Let's install `@structure-js/datastructure` npm-package.
+### Let's install `@structure-js/datastructure` npm-package.
 
 ```
 npm i @structure-js/datastructure
@@ -125,7 +125,7 @@ Then, this graph would be like this. [Image 1]
 
 
 
-#### Next, Let's delete Edge 'G' to 'A'.
+### Next, Let's delete Edge 'G' to 'A'.
 
 ```js
 // Remove edge in graph.
@@ -143,7 +143,7 @@ graph.vertexSize : 7
 graph.edgeSize : 10
 ```
 
-#### Next, Let's delete Vertex 'G'. Then, All edges that contains 'G' will be deleted also.
+### Next, Let's delete Vertex 'G'. Then, All edges that contains 'G' will be deleted also.
 
 ```js
 // Remove vertex in graph, and also remove edges contains that vertex.
@@ -161,7 +161,7 @@ graph.vertexSize : 6
 graph.edgeSize : 8
 ```
 
-#### Next, Let's get distance and path between two vertexes.  
+### Next, Let's get distance and path between two vertexes.  
 
 This time, this will use `Dijkstra Algorithm` since this graph doesn't have negative-weighted edge.
 
@@ -200,14 +200,14 @@ graph.getPath('F', 'A') :
 
 `9007199254740991` is Number.MAX_SAFE_INTEGER (in my test environment).
 
-#### Next, Let's update weight in a edge.
+### Next, Let's update weight in a edge.
 ```
 // Update weight in target edge.
 // Graph.updateEdgeWeight(key1, key2, newWeight)
 graph.updateEdgeWeight('A', 'B', -2)
 ```
 
-#### Next, Let's get distance and path between two vertexes.  
+### Next, Let's get distance and path between two vertexes.  
 
 This time, this will use `Bellman-Ford's Algorithm` since this graph has negative-weighted edge.
 
