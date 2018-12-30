@@ -30,11 +30,11 @@
 
 ## Methods
 
-- `addVertex(key)`
+#### `addVertex(key)`
 blahblah
-- `removeVertex(key)`
+#### `removeVertex(key)`
 > blahblah
-- `hasVertex(key)`
+#### `hasVertex(key)`
 > blahblah
 - `getVertex(key)`
 > Return `Graph.Vertex` that has `key` as its key.
