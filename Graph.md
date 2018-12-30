@@ -122,7 +122,8 @@ graph.vertexSize : 6
 graph.edgeSize : 8
 ```
 
-Next, Let's get distance and path between two vertexes.
+Next, Let's get distance and path between two vertexes.  
+This time, this use `Dijkstra Algorithm` since this graph doesn't have negative-weighted edge.
 
 ```js
 // return distance between two vertexes.
@@ -157,3 +158,43 @@ graph.getPath('F', 'A') :
 
 `9007199254740991` is Number.MAX_SAFE_INTEGER (in my test environment).
 
+Next, Let's update weight in a edge.
+```
+// Update weight in target edge.
+// Graph.updateEdgeWeight(key1, key2, newWeight)
+graph.updateEdgeWeight('A', 'B', -2)
+```
+
+Next, Let's get distance and path between two vertexes.  
+This time, this use `Dijkstra Algorithm` since this graph doesn't have negative-weighted edge.
+
+```js
+// return distance between two vertexes.
+// Graph.getDistance(key1, key2)
+console.log("graph.getDistance('A', 'A') : " + graph.getDistance('A', 'A'));
+console.log("graph.getDistance('A', 'B') : " + graph.getDistance('A', 'B'));
+console.log("graph.getDistance('A', 'E') : " + graph.getDistance('A', 'E'));
+console.log("graph.getDistance('E', 'A') : " + graph.getDistance('E', 'A'));
+console.log("graph.getDistance('F', 'A') : " + graph.getDistance('F', 'A'));
+    
+// return path between two vertexes.
+// Graph.getPath(key1, key2)
+console.log("graph.getPath('A', 'A') : " + graph.getPath('A', 'A'));
+console.log("graph.getPath('A', 'B') : " + graph.getPath('A', 'B'));
+console.log("graph.getPath('A', 'E') : " + graph.getPath('A', 'E'));
+console.log("graph.getPath('E', 'A') : " + graph.getPath('E', 'A'));
+console.log("graph.getPath('F', 'A') : " + graph.getPath('F', 'A'));
+```
+
+```
+graph.getDistance('A', 'A') : 0
+graph.getDistance('A', 'B') : -2
+graph.getDistance('A', 'E') : 3
+graph.getDistance('E', 'A') : 9007199254740991
+graph.getDistance('F', 'A') : 9007199254740991
+graph.getPath('A', 'A') : A
+graph.getPath('A', 'B') : A,B
+graph.getPath('A', 'E') : A,B,C,E
+graph.getPath('E', 'A') : 
+graph.getPath('F', 'A') : 
+```
