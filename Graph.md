@@ -122,8 +122,9 @@ graph.vertexSize : 6
 graph.edgeSize : 8
 ```
 
-Next, Let's get distance and path between two vertexes.  
-This time, this use `Dijkstra Algorithm` since this graph doesn't have negative-weighted edge.
+#### Next, Let's get distance and path between two vertexes.  
+
+This time, this will use `Dijkstra Algorithm` since this graph doesn't have negative-weighted edge.
 
 ```js
 // return distance between two vertexes.
@@ -158,15 +159,16 @@ graph.getPath('F', 'A') :
 
 `9007199254740991` is Number.MAX_SAFE_INTEGER (in my test environment).
 
-Next, Let's update weight in a edge.
+#### Next, Let's update weight in a edge.
 ```
 // Update weight in target edge.
 // Graph.updateEdgeWeight(key1, key2, newWeight)
 graph.updateEdgeWeight('A', 'B', -2)
 ```
 
-Next, Let's get distance and path between two vertexes.  
-This time, this use `Dijkstra Algorithm` since this graph doesn't have negative-weighted edge.
+#### Next, Let's get distance and path between two vertexes.  
+
+This time, this will use `Bellman-Ford's Algorithm` since this graph has negative-weighted edge.
 
 ```js
 // return distance between two vertexes.
