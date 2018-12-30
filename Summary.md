@@ -1,13 +1,19 @@
 > datastructure is a library of data structures available in JavaScript.
 
 ### Overview
-* `linked list`
-* `stack`
-* `queue`
-* `dequeue`
-* `graph`
-* `tree`
-* `binary search tree`
+- [`**List**`](./List)
+- [**Stack**](./Stack)
+- [**Queue**](./Queue)
+- [**Deque**](./Deque)
+- [**Heap**](./Heap)
+- [**MaxHeap**](./MaxHeap)
+- [**MinHeap**](./MinHeap)
+- [**PriorityQueue**](./PriorityQueue)
+- [**Tree**](./Tree)
+- [**BinarySearchTree**](./BinarySearchTree)
+- [**BTree**](./BTree)
+- [**Graph**](./Graph)
+- [**UndirectedGraph**](./UndirectedGraph)
 
 ### Repo Structure
 * `lib/` - data structure library
