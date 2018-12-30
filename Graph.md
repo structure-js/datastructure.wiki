@@ -1,8 +1,8 @@
 > A Graph is a non-linear data structure consisting of nodes and edges. This is implemented with Adjacency List.
 
-- Adjacency-Matrix
+- ~~Adjacency-Matrix~~
 
-- Adjacency-List
+- **Adjacency-List**
 
 ## Search Algorithm
 
