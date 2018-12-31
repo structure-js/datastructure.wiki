@@ -1,5 +1,22 @@
 > Stack is a linear data structure which follows a particular order in which the operations are performed. The order may be LIFO(Last In First Out) or FILO(First In Last Out).
 
+## Properties
+- top
+- size
+
+## Methods
+#### `push(value)`
+&emsp; Push a node with a value in the stack.
+#### `pop()`
+&emsp; Pop top node of the stack.
+#### `top()`
+&emsp; Return top node of the stack.
+#### `size()`
+&emsp; Return size of the stack.
+#### `isEmpty()`
+&emsp; Check the stack is empty.
+#### `clear()`
+&emsp; Clear the stack.
 # Example
 
 ```js
