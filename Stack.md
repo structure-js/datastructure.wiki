@@ -10,7 +10,7 @@
 #### `pop()`
 &emsp; Pop the top node of the stack.
 #### `top()`
-&emsp; Return the top node of the stack.
+&emsp; Return value of the top node of the stack.
 #### `size()`
 &emsp; Return size of the stack.
 #### `isEmpty()`
