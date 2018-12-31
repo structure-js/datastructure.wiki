@@ -2,17 +2,17 @@
 
 ## Methods
 #### `pushFront(value)`
-&emsp; Insert a node with a value in front of the deque.
+&emsp; Insert the node with a value in front of the deque.
 #### `pushBack(value)`
-&emsp; Insert a node with a value in back of the deque.
+&emsp; Insert the node with a value in back of the deque.
 #### `popFront()`
-&emsp; Delete a node in front of the deque.
+&emsp; Delete the node in front of the deque.
 #### `popBack()`
-&emsp; Delete a node in back of the deque.
+&emsp; Delete the node in back of the deque.
 #### `front()`
-&emsp; Return a node in front of the deque.
+&emsp; Return value of the node in front of the deque.
 #### `back()`
-&emsp; Return a node in back of the deque.
+&emsp; Return value of the node in back of the deque.
 #### `size()`
 &emsp; Return size of the deque.
 #### `isEmpty()`
