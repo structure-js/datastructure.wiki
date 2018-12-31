@@ -125,9 +125,11 @@ graph.vertexSize : 7
 graph.edgeSize : 10
 ```
 
-Then, this graph would be like this. [Image 1]
+Then, this graph would be like this. 
 
-
+<img src="https://github.com/structure-js/images/blob/master/UndirectedGraph/1_after_insert.png" width=40% height=40% >
+<br /><center>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 1]</center></img>
 
 ### Next, Let's delete Edge 'G' to 'A'.
 
