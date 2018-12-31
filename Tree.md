@@ -121,7 +121,7 @@ tree.nodeSize : 5
 
 <img src="https://github.com/structure-js/images/blob/master/Tree/1_after_insert.png" width=40% height=40% />
 <br />
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 1]
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 1]
 
 
 #### Then, Let's traverse this tree.
@@ -156,17 +156,17 @@ Depth First Search pre-order
 
 <img src="https://github.com/structure-js/images/blob/master/Tree/2_bfs.png" width=40% height=40% />
 <br />
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 2 - BFS]
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 2 - BFS]
 <br />
 
 
 <img src="https://github.com/structure-js/images/blob/master/Tree/3_dfs_post_order.png" width=40% height=40% />
 <br />
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 3 - DFS post-order]
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 3 - DFS post-order]
 <br />
 
 
 <img src="https://github.com/structure-js/images/blob/master/Tree/4_dfs_pre_order.png" width=40% height=40% />
 <br />
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 4 - DFS pre-order]
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 4 - DFS pre-order]
 <br />
