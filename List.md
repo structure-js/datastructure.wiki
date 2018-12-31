@@ -1,4 +1,29 @@
-> blahblah
+>  Linked list is a linear collection of data elements, whose order is not given by their physical placement in memory. Instead, each element points to the next. It is a data structure consisting of a collection of nodes which together represent a sequence. In its most basic form, each node contains: data, and a reference (in other words, a link) to the next node in the sequence. This structure allows for efficient insertion or removal of elements from any position in the sequence during iteration. More complex variants add additional links, allowing more efficient insertion or removal of nodes at arbitrary positions. A drawback of linked lists is that access time is linear (and difficult to pipeline). Faster access, such as random access, is not feasible. Arrays have better cache locality compared to linked lists
+
+## Properties
+- first
+- last
+- size
+
+## Methods
+#### `pushFront(value)`
+&emsp; Insert a node with a value in front of the list.
+#### `pushBack(value)`
+&emsp; Insert a node with a value in back of the list.
+#### `popFront(value)`
+&emsp; Delete a node in front of the list.
+#### `popBack(value)`
+&emsp; Delete a node in back of the list.
+#### `front()`
+&emsp; Return a node in front of the list.
+#### `back()`
+&emsp; Return a node in back of the list.
+#### `size()`
+&emsp; Return size of the list.
+#### `isEmpty()`
+&emsp; Check the list is empty.
+#### `clear()`
+&emsp; Clear the list.
 
 # Example
 
