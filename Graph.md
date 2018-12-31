@@ -122,11 +122,11 @@ graph.edgeSize : 11
 ```
 
 Then, this graph would be like this. 
-<center>
+
 <img id="Image1" src="https://github.com/structure-js/images/blob/master/Graph/1_after_insert.png" style="border-width:0px;"  width="50%" height="50%" align="center"/>
 <br />
-<p margin-left:50px>[Image 1]</p>
-</center>
+<center><p align="center">[Image 1]</p></center>
+
 ### Next, Let's delete Edge 'G' to 'A'.
 
 ```js
