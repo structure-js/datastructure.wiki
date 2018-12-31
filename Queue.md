@@ -7,11 +7,11 @@
 
 ## Methods
 #### `push(value)`
-&emsp; Push a node with a value in the queue.
+&emsp; Push the node with a value in the queue.
 #### `pop()`
-&emsp; Pop front node of the queue.
+&emsp; Pop the front node of the queue.
 #### `front()`
-&emsp; Return front node of the queue.
+&emsp; Return value of the front node of the queue.
 #### `size()`
 &emsp; Return size of the queue.
 #### `isEmpty()`
