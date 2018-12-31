@@ -1,11 +1,19 @@
 > Tree is a non-linear data structure simulates a hierarchical tree structure, with a root value and sub-trees of children with a parent node, represented as a set of linked nodes.  
 This tree cannot have any duplicate node.
 
-# Parameters
+# Properties
 
-- nodeSize
-- height
-- root
+#### nodeSize : `Number`
+
+&emsp; Number of nodes in this tree.
+
+#### height : `Number`
+
+&emsp; Height of this tree.
+
+#### root : `Tree.Node`
+
+&emsp; Root node of this tree. 
 
 # Methods
 
@@ -14,7 +22,15 @@ This tree cannot have any duplicate node.
 
 # Inner classes
 
-## Tree.Node
+### Tree.Node
+
+#### Properties
+
+- 
+
+#### Methods
+
+- 
 
 # Example
 
