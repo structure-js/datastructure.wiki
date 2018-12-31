@@ -119,8 +119,12 @@ tree.root.children :
 tree.nodeSize : 5
 ```
 
-#### Then, Let's traverse this tree.
+<img src="https://github.com/structure-js/images/blob/master/Tree/1_after_insert.png" width=40% height=40% />
+<br />
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 1]
 
+
+#### Then, Let's traverse this tree.
 ```js
 console.log("Breadth First Search")
 for(let node of tree.bfsIterator()){
@@ -149,3 +153,17 @@ Depth First Search post-order
 Depth First Search pre-order
 2	3	4	5	1	
 ```
+
+<img src="https://github.com/structure-js/images/blob/master/Tree/2_bfs.png" width=40% height=40% />
+<br />
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 2 - BFS]
+
+
+<img src="https://github.com/structure-js/images/blob/master/Tree/3_dfs_post_order.png" width=40% height=40% />
+<br />
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 3 - DFS post-order]
+
+
+<img src="https://github.com/structure-js/images/blob/master/Tree/4_dfs_pre_order.png" width=40% height=40% />
+<br />
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 4 - DFS pre-order]
