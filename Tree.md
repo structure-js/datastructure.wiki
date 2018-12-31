@@ -3,16 +3,13 @@ This tree cannot have any duplicate node.
 
 # Properties
 
-#### nodeSize : `Number`
-
+#### `nodeSize` : `Number`
 &emsp; Number of nodes in this tree.
 
-#### height : `Number`
-
+#### `height` : `Number`
 &emsp; Height of this tree.
 
-#### root : `Tree.Node`
-
+#### `root` : `Tree.Node`
 &emsp; Root node of this tree. 
 
 # Methods
@@ -20,17 +17,46 @@ This tree cannot have any duplicate node.
 #### `insertTo(targetValue, newValue)`
 &emsp; Insert a 'new child-node with value `targetValue`' to 'old node with value `newValue`'.
 
+#### `isEmpty()`
+&emsp; Return whether this tree hasn't any node.
+
+#### `contains(value)`
+&emsp; Return whether this tree has a node with value `value`.
+
+#### `getNode(value)`
+&emsp; Return the node with value `value`.
+
+#### `deleteNode(value)`
+&emsp; Delete and return the node with value `value`.
+
+#### `bfsIterator()`
+&emsp; Return `Iterator` of `Tree.Node` for BFS(Breadth First Search).
+
+#### `dfsIterator()`
+&emsp; Return `Iterator` of `Tree.Node` for DFS(Depth First Search) post-order.
+
+#### `dfsIteratorPreOrder()`
+&emsp; Return `Iterator` of `Tree.Node` for DFS(Depth First Search) pre-order.
+
 # Inner classes
 
-### Tree.Node
+## Tree.Node
 
-#### Properties
+### Properties
 
-- 
+#### `value` : `Number`
+&emsp; 
 
-#### Methods
+#### `parent` : `Tree.Node`
+&emsp; 
 
-- 
+#### `children` : `Array` of `Tree.Node`
+&emsp; 
+
+### Methods
+
+#### `isRoot()`
+&emsp; Return whether this node is a root of tree.
 
 # Example
 
@@ -85,4 +111,35 @@ tree.root.children :
     children: [ [Object] ],
     childrenSize: 1 } ]
 tree.nodeSize : 5
+```
+
+#### Then, Let's traverse this tree.
+
+```js
+console.log("Breadth First Search")
+for(let node of tree.bfsIterator()){
+    process.stdout.write(node.value + "\t");
+}
+console.log();
+
+console.log("Depth First Search post-order")
+for(let node of tree.dfsIterator()){
+    process.stdout.write(node.value + "\t");
+}
+console.log();
+
+console.log("Depth First Search pre-order")
+for(let node of tree.dfsIteratorPreOrder()){
+    process.stdout.write(node.value + "\t");
+}
+```
+
+#### result
+```
+Breadth First Search
+2	3	4	5	1	
+Depth First Search post-order
+3	4	1	5	2	
+Depth First Search pre-order
+2	3	4	5	1	
 ```
