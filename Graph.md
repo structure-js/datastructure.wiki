@@ -123,7 +123,8 @@ graph.edgeSize : 11
 
 Then, this graph would be like this. 
 
--> <img id="Image1" src="https://github.com/structure-js/images/blob/master/Graph/1_after_insert.png" style="border-width:0px;"  width="50%" height="50%" align="center"  style="display: block; margin: auto;"/> <-
+![Image1](https://github.com/structure-js/images/blob/master/Graph/1_after_insert.png){:height="36px" width="36px"}.
+
 <br />
 <center><p align="center">[Image 1]</p></center>
 
