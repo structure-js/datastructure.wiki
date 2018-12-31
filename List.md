@@ -7,23 +7,29 @@
 
 ## Methods
 #### `pushFront(value)`
-&emsp; Insert a node with a value in front of the list.
+&emsp; Insert the node with a value in front of the list.
 #### `pushBack(value)`
-&emsp; Insert a node with a value in back of the list.
+&emsp; Insert the node with a value in back of the list.
 #### `popFront()`
-&emsp; Delete a node in front of the list.
+&emsp; Delete the node in front of the list.
 #### `popBack()`
-&emsp; Delete a node in back of the list.
+&emsp; Delete the node in back of the list.
 #### `front()`
-&emsp; Return a node in front of the list.
+&emsp; Return value of the node in front of the list.
 #### `back()`
-&emsp; Return a node in back of the list.
+&emsp; Return value of the node in back of the list.
 #### `size()`
 &emsp; Return size of the list.
 #### `isEmpty()`
 &emsp; Check the list is empty.
 #### `clear()`
 &emsp; Clear the list.
+#### `at(index)`
+&emsp; Return the node located at the index of the list.
+#### `insert(index,value)`
+&emsp; Insert the node at the index position of the list.
+#### `delete(index)`
+&emsp; Delete the node located at the index of the list.
 
 # Example
 
