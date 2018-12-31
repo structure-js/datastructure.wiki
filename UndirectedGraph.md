@@ -127,9 +127,9 @@ graph.edgeSize : 10
 
 Then, this graph would be like this. 
 
-<img src="https://github.com/structure-js/images/blob/master/UndirectedGraph/1_after_insert.png" width=40% height=40% >
-<br /><center>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 1]</center></img>
+<img src="https://github.com/structure-js/images/blob/master/UndirectedGraph/1_after_insert.png" width=40% height=40% />
+<br />
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 1]
 
 ### Next, Let's delete Edge 'G' to 'A'.
 
@@ -149,7 +149,11 @@ graph.vertexSize : 7
 graph.edgeSize : 9
 ```
 
-Then, this graph would be like this. [Image 2, 3]
+Then, this graph would be like this. 
+
+<img src="https://github.com/structure-js/images/blob/master/UndirectedGraph/2_after_delete_edge_1.png" width=40% height=40% />
+<br />
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 2]
 
 ### Next, Let's delete Vertex 'G'. Then, All edges that contains 'G' will be deleted also.
 
@@ -169,7 +173,11 @@ graph.vertexSize : 6
 graph.edgeSize : 7
 ```
 
-Then, this graph would be like this. [Image 4, 5]
+Then, this graph would be like this.
+
+<img src="https://github.com/structure-js/images/blob/master/UndirectedGraph/2_after_delete_vertex_1.png" width=40% height=40% />
+<br />
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 3]
 
 ### Next, Let's get distance and path between two vertexes.  
 
