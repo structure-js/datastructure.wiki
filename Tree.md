@@ -60,6 +60,12 @@ This tree cannot have any duplicate node.
 
 # Example
 
+### Let's install `@structure-js/datastructure` npm-package.
+
+```
+npm i @structure-js/datastructure
+```
+
 ```js
 let Tree = require('@structure-js/datastructure').Tree;
 
