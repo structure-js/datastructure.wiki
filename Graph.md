@@ -123,7 +123,7 @@ graph.edgeSize : 11
 
 Then, this graph would be like this. [Image 1]
 
-![Graph_insert](https://github.com/structure-js/images/blob/master/Graph/1_after_insert.png){ width=150px height=150px}
+![Graph_insert](https://github.com/structure-js/images/blob/master/Graph/1_after_insert.png =100x20)
 
 ##### [Image 1]
 
