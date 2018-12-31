@@ -6,11 +6,11 @@
 
 ## Methods
 #### `push(value)`
-&emsp; Push a node with a value in the stack.
+&emsp; Push the node with a value in the stack.
 #### `pop()`
-&emsp; Pop top node of the stack.
+&emsp; Pop the top node of the stack.
 #### `top()`
-&emsp; Return top node of the stack.
+&emsp; Return the top node of the stack.
 #### `size()`
 &emsp; Return size of the stack.
 #### `isEmpty()`
