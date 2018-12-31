@@ -105,9 +105,9 @@ graph.addEdge('E', 'F', 1);
 graph.addEdge('E', 'G', 2);
 graph.addEdge('G', 'A', 1);
 graph.addEdge('G', 'B', 2);
-// If you try to add edge that already added, throw error
+// If you try to add edge that already added, it would throw error
 // graph.addEdge('G', 'B', 2);    // AlreadyExistEdgeError : G -> B
-// If you try to add edge that contains non-existent vertex, throw error
+// If you try to add edge that contains non-existent vertex, it would throw error
 // graph.addEdge('H', 'B', 2);    // NotExistError : H
 
 console.log("graph.vertexSize : " + graph.vertexSize);
@@ -123,7 +123,7 @@ graph.edgeSize : 11
 
 Then, this graph would be like this. [Image 1]
 
-
+![Graph_insert](https://github.com/structure-js/images/blob/master/Graph/1_after_insert.png)
 
 ### Next, Let's delete Edge 'G' to 'A'.
 
