@@ -171,7 +171,7 @@ graph.vertexSize : 6
 graph.edgeSize : 8
 ```
 
-Then, this graph would be like this. [Image 3]
+Then, this graph would be like this.
 
 <img src="https://github.com/structure-js/images/blob/master/Graph/3_after_delete_vertex_1.png" width=40% height=40% margin-left=150/>
 <br />
