@@ -1,7 +1,7 @@
 > Tree is a non-linear data structure simulates a hierarchical tree structure, with a root value and sub-trees of children with a parent node, represented as a set of linked nodes.  
 This tree cannot have any duplicate node.
 
-# Properties
+## Properties
 
 #### `nodeSize` : `Number`
 &emsp; Number of nodes in this tree.
@@ -12,7 +12,7 @@ This tree cannot have any duplicate node.
 #### `root` : `Tree.Node`
 &emsp; Root node of this tree. 
 
-# Methods
+## Methods
 
 #### `insertTo(targetValue, newValue)`
 &emsp; Insert a 'new child-node with value `targetValue`' to 'old node with value `newValue`'.
