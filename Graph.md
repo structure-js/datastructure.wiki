@@ -121,10 +121,10 @@ graph.vertexSize : 7
 graph.edgeSize : 11
 ```
 
-Then, this graph would be like this. [Image 1]
+Then, this graph would be like this. 
 
 <div style="text-align:center">
-<img id="Image1" src="https://github.com/structure-js/images/blob/master/Graph/1_after_insert.png" style="border-width:0px;"  width="50%" height="50%"/>
+<img id="Image1" src="https://github.com/structure-js/images/blob/master/Graph/1_after_insert.png" style="border-width:0px;"  width="50%" height="50%" align="middle"/>
 <br />
 [Image 1]
 </div>
