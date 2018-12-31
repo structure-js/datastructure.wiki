@@ -10,9 +10,9 @@
 &emsp; Insert a node with a value in front of the list.
 #### `pushBack(value)`
 &emsp; Insert a node with a value in back of the list.
-#### `popFront(value)`
+#### `popFront()`
 &emsp; Delete a node in front of the list.
-#### `popBack(value)`
+#### `popBack()`
 &emsp; Delete a node in back of the list.
 #### `front()`
 &emsp; Return a node in front of the list.
