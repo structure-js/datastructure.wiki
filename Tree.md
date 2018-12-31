@@ -10,6 +10,7 @@ This tree cannot have any duplicate node.
 # Methods
 
 #### `insertTo(targetValue, newValue)`
+&emsp; Insert a 'new child-node with value `targetValue`' to 'old node with value `newValue`'.
 
 # Inner classes
 
@@ -39,5 +40,33 @@ tree.insertTo(5,1);
 // Insert a 'new child-node with value `2`' to 'old node with value `5`'.
 // But, this throw `AlreadyExistError` because this tree already has `node with value 2`.
 //tree.insertTo(5,2);
+
+console.log("tree.nodeSize : " + tree.nodeSize);
+console.log("tree.root.value : " + tree.root.value);
+console.log("tree.root.getParent() : " + tree.root.getParent());
+console.log("tree.root.children : ");
+console.log(tree.root.children);
 ```
 
+#### result
+
+```tree.root.value : 2
+tree.root.getParent() : null
+tree.root.children : 
+[ { value: 3,
+    parent:
+     { value: 2, parent: null, children: [Circular], childrenSize: 3 },
+    children: [],
+    childrenSize: 0 },
+  { value: 4,
+    parent:
+     { value: 2, parent: null, children: [Circular], childrenSize: 3 },
+    children: [],
+    childrenSize: 0 },
+  { value: 5,
+    parent:
+     { value: 2, parent: null, children: [Circular], childrenSize: 3 },
+    children: [ [Object] ],
+    childrenSize: 1 } ]
+tree.nodeSize : 5
+```
