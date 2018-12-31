@@ -1,6 +1,4 @@
-> blahblah
-
-# Example
+> A Heap is a special Tree-based data structure in which the tree is a complete binary tree. Generally, Heaps can be of two types
 
 ```js
 let Heap = require('@structure-js/datastructure').Heap;
