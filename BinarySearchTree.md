@@ -26,8 +26,8 @@ This is implemented using 'Red-black tree'. Red-black tree is a kind of self-bal
 
 ## Methods
 
-#### `insert(value)`
-&emsp; Insert a new node with value `value`.
+#### `insert(key[, value])`
+&emsp; Insert a new node with key `key`.
 
 #### `isEmpty()`
 &emsp; Return whether this tree hasn't any node.
@@ -35,11 +35,11 @@ This is implemented using 'Red-black tree'. Red-black tree is a kind of self-bal
 #### `contains(value)`
 &emsp; Return whether this tree has a node with value `value`.
 
-#### `getNode(value)`
-&emsp; Return the node with value `value`.
+#### `getNode(key)`
+&emsp; Return the node with value `key`.
 
-#### `delete(value)`
-&emsp; Delete the node with value `value`.
+#### `delete(key)`
+&emsp; Delete the node with value `key`.
 
 #### `bfsIterator()`
 &emsp; Return `Iterator` of `Tree.Node` for BFS(Breadth First Search).
@@ -56,32 +56,131 @@ This is implemented using 'Red-black tree'. Red-black tree is a kind of self-bal
 
 ### Properties
 
-#### `value` : `Number`
-&emsp; 
+#### `key` : `*`
+&emsp; Key of this node. Key of node can be `Number`, `String` and `anything that has 'compareTo(*)' method`.
+
+#### `value` : `*`
+&emsp; Value of this node
 
 #### `parent` : `Tree.Node`
-&emsp; 
+&emsp; Parent of this node. Root node has null as `parent`.
 
 #### `children` : `Array` of `Tree.Node`
-&emsp; 
+&emsp; Children of this node. Leaf nodes have null as `children`.
 
 ### Methods
 
 #### `isRoot()`
 &emsp; Return whether this node is a root of tree.
 
-# Example
+## Example
 
-### Let's install `@structure-js/datastructure` npm-package.
+### First, Let's install `@structure-js/datastructure` npm-package.
 
 ```
 npm i @structure-js/datastructure
 ```
 
-# Example
+### Next, Let's create binary search tree and insert nodes to it.
 
 ```js
 let BinarySearchTree = require('@structure-js/datastructure').BinarySearchTree;
 
-let bst = new BinarySearchTree();
+let tree = new BinarySearchTree();
+
+tree.insert(2);
+tree.insert(3);
+tree.insert(1);
+tree.insert(4);
+tree.insert(5);
+tree.insert(8);
+tree.insert(9);
+tree.insert(10);
+tree.insert(11);
+tree.insert(20);
+tree.insert(15);
+tree.insert(17);
+tree.insert(16);
+tree.insert(12);
+tree.insert(13);
+
+console.log("tree.root.value : " + tree.root.value);
+console.log("tree.getMax() : " + tree.getMax());
+console.log("tree.getMin() : " + tree.getMin());
+console.log("tree.size : " + tree.size);
+```
+
+#### result
+
+```
+tree.root.value : 10
+tree.getMax() : 20
+tree.getMin() : 1
+tree.size : 15
+```
+
+[Image 1]
+
+### Next, Let's delete some nodes.
+
+```js
+tree.delete(13);
+tree.delete(9);
+tree.delete(1);
+tree.delete(10);
+
+console.log("tree.root.value : " + tree.root.value);
+console.log("tree.getMax() : " + tree.getMax());
+console.log("tree.getMin() : " + tree.getMin());
+console.log("tree.size : " + tree.size);
+```
+
+#### result
+
+```
+tree.root.value : 11
+tree.getMax() : 20
+tree.getMin() : 2
+tree.size : 11
+```
+
+### Let's insert custom object
+```js
+let CustomObj = function (alias, value) {
+    this.alias = alias;
+    this.value = value;
+}
+CustomObj.prototype.compareTo = function(object){
+    if(this.key === object.key){
+        return 0;
+    }
+    return this.key > object.key ? 1: -1;
+}
+
+let tree = new BinarySearchTree();
+
+tree.insert(2, new CustomObj("My github", "github.com/HeechanYang"));
+tree.insert(3, new CustomObj("Js lib repo", "github.com/structure-js/datastructure"));
+tree.insert(1, new CustomObj("Naver", "www.naver.com"));
+tree.insert(4, new CustomObj("Google", "www.google.com"));
+tree.insert(5, new CustomObj("Daum", "www.daum.net"));
+tree.insert(8, new CustomObj("11번가", "www.11st.com"));
+tree.insert(9, new CustomObj("wikipedia", "www.wikipedia.com"));
+tree.insert(10, new CustomObj("My blog", "heechanyang.github.io"));
+tree.insert(11, new CustomObj("firstmall", "www.firstmall.kr"));
+tree.insert(20, new CustomObj("wix", "ko.wix.com"));
+tree.insert(15, new CustomObj("sixshop", "www.sixshop.com/"));
+tree.insert(17, new CustomObj("sabangnet", "www.sabangnet.co.kr/"));
+tree.insert(16, new CustomObj("compuzone", "www.compuzone.co.kr"));
+tree.insert(12, new CustomObj("brunch", "brunch.co.kr"));
+tree.insert(13, new CustomObj("jaewook", "jaewook.net"));
+```
+#### result
+```
+tree.root.key : 10
+tree.root.value : 
+CustomObj { alias: 'My blog', value: 'heechanyang.github.io' }
+tree.getMax() : 20
+tree.getMin() : 1
+tree.size : 15
 ```
