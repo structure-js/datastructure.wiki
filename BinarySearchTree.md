@@ -57,7 +57,7 @@ This is implemented using 'Red-black tree'. Red-black tree is a kind of self-bal
 ### Properties
 
 #### `key` : `*`
-&emsp; Key of this node. Key of node can be `Number`, `String` and `anything that has 'compareTo(*)' method`.
+&emsp; Key of this node. Key of node can be `Number`, `String` and `anything that has 'compareTo(*)' method`. This `compareTo(*)` method have to return `0(equal)` or `positive-number(bigger)` or `negative number(smaller)`.
 
 #### `value` : `*`
 &emsp; Value of this node
