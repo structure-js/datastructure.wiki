@@ -26,13 +26,17 @@ npm i @structure-js/datastructure
 ```js
 let Stack = require('@structure-js/datastructure').Stack;
 
-var stack = new Stack();
+let stack = new Stack();
 
 stack.push(3);
-stack.push(4);
-stack.push(8);
-stack.push(7);
 stack.push(1);
+stack.push(13);
+stack.push(12);
+stack.push(7);
+stack.push(9);
+
+console.log("stack.top() : " + stack.top());
+console.log("stack.size() : " + stack.size());
 ```
 
 #### result
@@ -40,4 +44,22 @@ stack.push(1);
 
 ```
 
+Then it would be like this.
+
 [Image1]
+
+### Next, Let's `pop` each values.
+
+```js
+let str = "";
+while(!stack.isEmpty()){
+    str += stack.pop() + "\t";
+}
+console.log(str);
+```
+
+#### result
+
+```
+9	7	12	13	1	3	
+```
