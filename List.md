@@ -4,8 +4,8 @@
 
 |action|time|
 |------|---|
-|Insertion|O(_log 1_)|
-|Deletion|O(_log 1_)|
+|Insertion|O(_1_)|
+|Deletion|O(_1_)|
 |Search|O(_n_)|
 
 ## Properties
