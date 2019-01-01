@@ -117,7 +117,9 @@ tree.getMin() : 1
 tree.size : 15
 ```
 
-[Image 1]
+<img src="https://github.com/structure-js/images/blob/master/BinarySearchTree/1_after_insert.png" width=40% height=40% />
+<br />
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 1]
 
 ### Next, Let's delete some nodes.
 
@@ -142,6 +144,10 @@ tree.getMin() : 2
 tree.size : 11
 ```
 
+<img src="https://github.com/structure-js/images/blob/master/BinarySearchTree/2_after_delete.png" width=40% height=40% />
+<br />
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 2]
+
 ### Let's insert custom object
 ```js
 let CustomObj = function (key, alias, value) {
@@ -156,23 +162,23 @@ CustomObj.prototype.compareTo = function(object){
     return this.key > object.key ? 1: -1;
 }
 
-let tree = new BinarySearchTree();
+let tree2 = new BinarySearchTree();
 
-tree.insert(new CustomObj(2,"My github", "github.com/HeechanYang"));
-tree.insert(new CustomObj(3,"Js lib repo", "github.com/structure-js/datastructure"));
-tree.insert(new CustomObj(1,"Naver", "www.naver.com"));
-tree.insert(new CustomObj(4,"Google", "www.google.com"));
-tree.insert(new CustomObj(5,"Daum", "www.daum.net"));
-tree.insert(new CustomObj(8,"11번가", "www.11st.com"));
-tree.insert(new CustomObj(9,"wikipedia", "www.wikipedia.com"));
-tree.insert(new CustomObj(10,"My blog", "heechanyang.github.io"));
-tree.insert(new CustomObj(11,"firstmall", "www.firstmall.kr"));
-tree.insert(new CustomObj(20,"wix", "ko.wix.com"));
-tree.insert(new CustomObj(15,"sixshop", "www.sixshop.com/"));
-tree.insert(new CustomObj(17,"sabangnet", "www.sabangnet.co.kr/"));
-tree.insert(new CustomObj(16,"compuzone", "www.compuzone.co.kr"));
-tree.insert(new CustomObj(12,"brunch", "brunch.co.kr"));
-tree.insert(new CustomObj(13,"jaewook", "jaewook.net"));
+tree2.insert(new CustomObj(2,"My github", "github.com/HeechanYang"));
+tree2.insert(new CustomObj(3,"Js lib repo", "github.com/structure-js/datastructure"));
+tree2.insert(new CustomObj(1,"Naver", "www.naver.com"));
+tree2.insert(new CustomObj(4,"Google", "www.google.com"));
+tree2.insert(new CustomObj(5,"Daum", "www.daum.net"));
+tree2.insert(new CustomObj(8,"11번가", "www.11st.com"));
+tree2.insert(new CustomObj(9,"wikipedia", "www.wikipedia.com"));
+tree2.insert(new CustomObj(10,"My blog", "heechanyang.github.io"));
+tree2.insert(new CustomObj(11,"firstmall", "www.firstmall.kr"));
+tree2.insert(new CustomObj(20,"wix", "ko.wix.com"));
+tree2.insert(new CustomObj(15,"sixshop", "www.sixshop.com/"));
+tree2.insert(new CustomObj(17,"sabangnet", "www.sabangnet.co.kr/"));
+tree2.insert(new CustomObj(16,"compuzone", "www.compuzone.co.kr"));
+tree2.insert(new CustomObj(12,"brunch", "brunch.co.kr"));
+tree2.insert(new CustomObj(13,"jaewook", "jaewook.net"));
 
 console.log("tree.root.key.value : " + tree.root.key.value);
 console.log("tree.root.key : ");
@@ -190,3 +196,7 @@ tree.getMax() : [object Object]
 tree.getMin() : [object Object]
 tree.size : 15
 ```
+
+<img src="https://github.com/structure-js/images/blob/master/BinarySearchTree/3_after_insert_custom_object.png" width=40% height=40% />
+<br />
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 3]
