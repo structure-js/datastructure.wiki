@@ -54,3 +54,8 @@ for(let num of list){
     process.stdout.write(num + "\t");
 }
 ```
+
+#### result
+```
+3	2	1	4	
+```
