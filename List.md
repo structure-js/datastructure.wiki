@@ -91,7 +91,7 @@ console.log(str);
 Then, It would be like this.
 [Image 2]
 
-### Next, Let's insert `1` again at index 2.
+### Next, Let's insert `1` again at index `2`.
 
 ```js
 list.insert(2, 1);
