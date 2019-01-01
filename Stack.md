@@ -19,8 +19,25 @@
 &emsp; Clear the stack.
 # Example
 
+```
+npm i @
+```
+
 ```js
 let Stack = require('@structure-js/datastructure').Stack;
 
-let stack = new Stack();
+var stack = new Stack();
+
+stack.push(3);
+stack.push(4);
+stack.push(8);
+stack.push(7);
+stack.push(1);
 ```
+
+#### result
+```
+
+```
+
+[Image1]
