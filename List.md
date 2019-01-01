@@ -76,7 +76,9 @@ list.at(2) : 1
 
 Then, It would be like this.
 
-[Iamge 1]
+<img src="https://github.com/structure-js/images/blob/master/List/1_after_insert.png" width=100% height=100% />
+<br />
+<p align="center"> [Image 1] </p>
 
 ### Next, Let's delete a node with index `2`.
 
@@ -97,7 +99,10 @@ console.log(str);
 ```
 
 Then, It would be like this.
-[Image 2]
+
+<img src="https://github.com/structure-js/images/blob/master/List/2_after_delete.png" width=100% height=100% />
+<br />
+<p align="center"> [Image 2] </p>
 
 ### Next, Let's insert `1` again at index `2`.
 
@@ -117,5 +122,8 @@ for(let num of list){
 ```
 
 Then, It would be like this.
-[Image 3]
+
+<img src="https://github.com/structure-js/images/blob/master/List/3_after_insert_again.png" width=100% height=100% />
+<br />
+<p align="center"> [Image 3] </p>
 
