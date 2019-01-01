@@ -1,4 +1,9 @@
 > Heap is a special Tree-based data structure in which the tree is a complete binary tree. Generally, Heaps can be of two types
+
+## Properties
+- list
+- compare
+
 ## Methods
 #### `push(value)`
 &emsp; Push the node with a value to heap.
