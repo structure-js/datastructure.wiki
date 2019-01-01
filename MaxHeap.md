@@ -1,6 +1,14 @@
 > Max-Heap the key present at the root node must be greatest among the keys present at all of it’s children. The same property must be recursively true for all sub-trees in that Binary Tree.
 Heap is based on `Complete Binary Tree`.
 
+## Time Complexity
+
+|action|time|
+|------|---|
+|find-max|O(_log n_)|
+|delete-top|O(_log n_)|
+|Insertion|O(_log n_)|
+
 ## Properties
 #### `list` : `Array`
 &emsp; list of 
