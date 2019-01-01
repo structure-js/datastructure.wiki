@@ -98,6 +98,6 @@ pq.size : 2
   CustomObject { weight: 3, price: 4 } ]
 ```
 
-<img src="https://github.com/structure-js/images/blob/master/PriorityQueue/2_after_pop.png" width=30% height=30% />
+<img src="https://github.com/structure-js/images/blob/master/PriorityQueue/2_after_pop.png" width=40% height=40% />
 <br />
 <p align="center"> [Image 2] </p>
