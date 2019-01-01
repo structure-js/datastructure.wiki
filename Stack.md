@@ -56,16 +56,21 @@ Then it would be like this.
 
 ```js
 let str = "";
-while(!stack.isEmpty()){
-    str += stack.pop() + "\t";
-}
+str += stack.pop() + "\t";
+str += stack.pop() + "\t";
+str += stack.pop() + "\t";
+str += stack.pop() + "\t";
+
 console.log(str);
+
+console.log("stack.top() : " + stack.top());
 console.log("stack.size() : " + stack.size());
 ```
 
 #### result
 
 ```
-9	7	12	13	1	3
-stack.size() : 0
+9	7	12	13	
+stack.top() : 1
+stack.size() : 2
 ```
