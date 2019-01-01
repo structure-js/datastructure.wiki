@@ -2,8 +2,10 @@
 Heap is a kind of `complete binary tree`.
 
 ## Properties
-- list
-- compare
+#### `list` : `Array`
+&emsp; list of 
+#### `compare` : `Function`
+&emsp; Function for compare value.
 
 ## Methods
 #### `push(value)`
