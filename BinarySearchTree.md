@@ -36,8 +36,8 @@ tree.insert(1);
 #### `isEmpty()`
 &emsp; Return whether this tree hasn't any node.
 
-#### `contains(value)`
-&emsp; Return whether this tree has a node with value `value`.
+#### `contains(key)`
+&emsp; Return whether this tree has a node with key `key`.
 
 #### `getNode(key)`
 &emsp; Return the node with value `key`.
