@@ -39,7 +39,7 @@
 npm i @structure-js/datastructure
 ```
 
-### Then, Let's create `List` and `push` some values.
+### If you have installed it, Let's create `List` and `push` some values.
 
 ```js
 let List = require('@structure-js/datastructure').List;
@@ -50,12 +50,64 @@ list.pushFront(2);
 list.pushFront(3);   
 list.pushBack(4);
 
+let str = "";
 for(let num of list){
-    process.stdout.write(num + "\t");
+    str += num + "\t";
+}
+console.log(str);
+
+console.log("list.at(2) : " + list.at(2));
+```
+
+#### result
+
+```
+3	2	1	4	
+list.at(2) : 1
+```
+
+Then, It would be like this.
+
+[Iamge 1]
+
+### Next, Let's delete a node with index `2`.
+
+```js
+list.delete(2);
+
+str = "";
+for(let num of list){
+    str += num + "\t";
+}
+console.log(str);
+```
+
+#### result
+
+```
+3	2	4	
+```
+
+Then, It would be like this.
+[Image 2]
+
+### Next, Let's insert `1` again at index 2.
+
+```js
+list.insert(2, 1);
+
+str = "";
+for(let num of list){
+    str += num + "\t";
 }
 ```
 
 #### result
+
 ```
 3	2	1	4	
 ```
+
+Then, It would be like this.
+[Image 3]
+
