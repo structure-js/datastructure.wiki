@@ -20,7 +20,7 @@
 # Example
 
 ```
-npm i @
+npm i @structure-js/datastructure
 ```
 
 ```js
