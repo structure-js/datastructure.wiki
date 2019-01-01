@@ -4,7 +4,7 @@
 
 |action|time|
 |------|---|
-|find-top|O(_log n_)|
+|find-top|O(_1_)|
 |delete-top|O(_log n_)|
 |Insertion|O(_log n_)|
 
