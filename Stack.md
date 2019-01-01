@@ -1,8 +1,11 @@
 > Stack is a linear data structure which follows a particular order in which the operations are performed. The order may be LIFO(Last In First Out) or FILO(First In Last Out).
 
 ## Properties
-- top
-- size
+#### `top` : `Stack.Node`
+&emsp; Top node of stack.
+
+#### `size` : `Number`
+&emsp; Size of stack.
 
 ## Methods
 #### `push(value)`
@@ -56,10 +59,12 @@ while(!stack.isEmpty()){
     str += stack.pop() + "\t";
 }
 console.log(str);
+console.log("stack.size() : " + stack.size());
 ```
 
 #### result
 
 ```
-9	7	12	13	1	3	
+9	7	12	13	1	3
+stack.size() : 0
 ```
