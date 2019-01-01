@@ -44,7 +44,8 @@ console.log("stack.size() : " + stack.size());
 
 #### result
 ```
-
+stack.top() : 9
+stack.size() : 6
 ```
 
 Then it would be like this.
