@@ -33,14 +33,18 @@
 
 # Example
 
-```
+### Let's install `@structure-js/datastructure` npm-package.
 
 ```
+npm i @structure-js/datastructure
+```
+
+### Then, Let's create `List` and `push` some values.
 
 ```js
 let List = require('@structure-js/datastructure').List;
 
-var list = new List();
+let list = new List();
 list.pushFront(1);
 list.pushFront(2);
 list.pushFront(3);   
