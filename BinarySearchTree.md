@@ -20,14 +20,11 @@ This is implemented using **`Red-black tree`**. Red-black tree is a kind of self
 #### `root` : `Tree.Node`
 &emsp; Root node of this tree. 
 
-#### `compare(value1, value2)` : `Function`
-&emsp; 
-
 
 ## Methods
 
-#### `insert(key[, value])`
-&emsp; Insert a new node with key `key`. If you don't insert value like this, the value is initialized to the key value.
+#### `insert(key)`
+&emsp; Insert a new node with key `key`
 ```js 
 tree.insert(1);
 ```
@@ -40,10 +37,10 @@ tree.insert(1);
 &emsp; Return whether this tree has a node with key `key`.
 
 #### `getNode(key)`
-&emsp; Return the node with value `key`.
+&emsp; Return the node with key `key`.
 
 #### `delete(key)`
-&emsp; Delete the node with value `key`.
+&emsp; Delete the node with key `key`.
 
 #### `bfsIterator()`
 &emsp; Return `Iterator` of `Tree.Node` for BFS(Breadth First Search).
@@ -62,9 +59,6 @@ tree.insert(1);
 
 #### `key` : `*`
 &emsp; Key of this node. Key of node can be `Number`, `String` and `anything that has 'compareTo(key)' method`. This `compareTo(key)` method have to return `0(equal)` or `positive-number(bigger)` or `negative number(smaller)`.
-
-#### `value` : `*`
-&emsp; Value of this node
 
 #### `parent` : `Tree.Node`
 &emsp; Parent of this node. Root node has null as `parent`.
@@ -108,7 +102,7 @@ tree.insert(16);
 tree.insert(12);
 tree.insert(13);
 
-console.log("tree.root.value : " + tree.root.value);
+console.log("tree.root.key : " + tree.root.key);
 console.log("tree.getMax() : " + tree.getMax());
 console.log("tree.getMin() : " + tree.getMin());
 console.log("tree.size : " + tree.size);
@@ -117,7 +111,7 @@ console.log("tree.size : " + tree.size);
 #### result
 
 ```
-tree.root.value : 10
+tree.root.key : 10
 tree.getMax() : 20
 tree.getMin() : 1
 tree.size : 15
@@ -133,7 +127,7 @@ tree.delete(9);
 tree.delete(1);
 tree.delete(10);
 
-console.log("tree.root.value : " + tree.root.value);
+console.log("tree.root.key : " + tree.root.key);
 console.log("tree.getMax() : " + tree.getMax());
 console.log("tree.getMin() : " + tree.getMin());
 console.log("tree.size : " + tree.size);
@@ -142,7 +136,7 @@ console.log("tree.size : " + tree.size);
 #### result
 
 ```
-tree.root.value : 11
+tree.root.key : 11
 tree.getMax() : 20
 tree.getMin() : 2
 tree.size : 11
