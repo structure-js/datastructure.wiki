@@ -1,9 +1,9 @@
 > Queue is a linear structure which follows a particular order in which the operations are performed. The order is First In First Out (FIFO).
 
 ## Properties
-- first
-- last
-- size
+#### `first` : `Queue.Node`
+#### `last` : `Queue.Node`
+#### `size` : `Number`
 
 ## Methods
 #### `push(value)`
