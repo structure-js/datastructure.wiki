@@ -33,8 +33,20 @@
 
 # Example
 
+```
+
+```
+
 ```js
 let List = require('@structure-js/datastructure').List;
 
-let list = new List();
+var list = new List();
+list.pushFront(1);
+list.pushFront(2);
+list.pushFront(3);   
+list.pushBack(4);
+
+for(let num of list){
+    process.stdout.write(num + "\t");
+}
 ```
