@@ -1,4 +1,8 @@
 > Min-Heap the key present at the root node must be minimum among the keys present at all of it’s children. The same property must be recursively true for all sub-trees in that Binary Tree.
+## Properties
+- list
+- compare
+
 ## Methods
 #### `push(value)`
 &emsp; Push the node with a value to heap.
