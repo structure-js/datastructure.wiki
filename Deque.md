@@ -1,5 +1,9 @@
 > Double-ended queue (abbreviated to deque) is an abstract data type that generalizes a queue, for which elements can be added to or removed from either the front (head) or back (tail).
 
+## Properties
+- first
+- last
+- size
 ## Methods
 #### `pushFront(value)`
 &emsp; Insert the node with a value in front of the deque.
