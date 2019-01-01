@@ -20,6 +20,9 @@
 
 ```js
 let PriorityQueue = require('@structure-js/datastructure').PriorityQueue;
-
-let priorityQueue = new PriorityQueue();
+let compare = (x, y) => {
+    // User-defined comparison function
+    return x > y;
+}
+let priorityQueue = new PriorityQueue(compare);
 ```
