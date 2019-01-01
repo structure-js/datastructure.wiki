@@ -119,7 +119,7 @@ tree.size : 15
 
 <img src="https://github.com/structure-js/images/blob/master/BinarySearchTree/1_after_insert.png" width=100% height=100% />
 <br />
-<center>[Image 1]</center>
+<center> [Image 1] </center>
 
 ### Next, Let's delete some nodes.
 
