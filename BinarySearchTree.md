@@ -119,7 +119,7 @@ tree.size : 15
 
 <img src="https://github.com/structure-js/images/blob/master/BinarySearchTree/1_after_insert.png" width=100% height=100% />
 <br />
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 1]
+<center>[Image 1]</center>
 
 ### Next, Let's delete some nodes.
 
@@ -146,7 +146,7 @@ tree.size : 11
 
 <img src="https://github.com/structure-js/images/blob/master/BinarySearchTree/2_after_delete.png" width=100% height=100% />
 <br />
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 2]
+<center>[Image 2]</center>
 
 ### Let's insert custom object
 ```js
@@ -199,4 +199,4 @@ tree.size : 15
 
 <img src="https://github.com/structure-js/images/blob/master/BinarySearchTree/3_after_insert_custom_object.png" width=100% height=100% />
 <br />
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 3]
+<center>[Image 3]</center>
