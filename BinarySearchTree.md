@@ -27,7 +27,11 @@ This is implemented using 'Red-black tree'. Red-black tree is a kind of self-bal
 ## Methods
 
 #### `insert(key[, value])`
-&emsp; Insert a new node with key `key`.
+&emsp; Insert a new node with key `key`. If you don't insert value like this, the value is initialized to the key value.
+```js 
+tree.insert(1);
+```
+
 
 #### `isEmpty()`
 &emsp; Return whether this tree hasn't any node.
