@@ -117,7 +117,7 @@ tree.getMin() : 1
 tree.size : 15
 ```
 
-<img src="https://github.com/structure-js/images/blob/master/BinarySearchTree/1_after_insert.png" width=40% height=40% />
+<img src="https://github.com/structure-js/images/blob/master/BinarySearchTree/1_after_insert.png" width=100% height=100% />
 <br />
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 1]
 
@@ -144,7 +144,7 @@ tree.getMin() : 2
 tree.size : 11
 ```
 
-<img src="https://github.com/structure-js/images/blob/master/BinarySearchTree/2_after_delete.png" width=40% height=40% />
+<img src="https://github.com/structure-js/images/blob/master/BinarySearchTree/2_after_delete.png" width=100% height=100% />
 <br />
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 2]
 
@@ -197,6 +197,6 @@ tree.getMin() : [object Object]
 tree.size : 15
 ```
 
-<img src="https://github.com/structure-js/images/blob/master/BinarySearchTree/3_after_insert_custom_object.png" width=40% height=40% />
+<img src="https://github.com/structure-js/images/blob/master/BinarySearchTree/3_after_insert_custom_object.png" width=100% height=100% />
 <br />
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Image 3]
