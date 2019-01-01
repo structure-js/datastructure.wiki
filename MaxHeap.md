@@ -5,7 +5,7 @@ Heap is based on `Complete Binary Tree`.
 
 |action|time|
 |------|---|
-|find-max|O(_log n_)|
+|find-max|O(_1_)|
 |delete-top|O(_log n_)|
 |Insertion|O(_log n_)|
 
