@@ -150,7 +150,8 @@ tree.size : 11
 
 ### Let's insert custom object
 ```js
-let CustomObj = function (alias, value) {
+let CustomObj = function (key, alias, value) {
+    this.key = key;
     this.alias = alias;
     this.value = value;
 }
@@ -163,28 +164,35 @@ CustomObj.prototype.compareTo = function(object){
 
 let tree = new BinarySearchTree();
 
-tree.insert(2, new CustomObj("My github", "github.com/HeechanYang"));
-tree.insert(3, new CustomObj("Js lib repo", "github.com/structure-js/datastructure"));
-tree.insert(1, new CustomObj("Naver", "www.naver.com"));
-tree.insert(4, new CustomObj("Google", "www.google.com"));
-tree.insert(5, new CustomObj("Daum", "www.daum.net"));
-tree.insert(8, new CustomObj("11번가", "www.11st.com"));
-tree.insert(9, new CustomObj("wikipedia", "www.wikipedia.com"));
-tree.insert(10, new CustomObj("My blog", "heechanyang.github.io"));
-tree.insert(11, new CustomObj("firstmall", "www.firstmall.kr"));
-tree.insert(20, new CustomObj("wix", "ko.wix.com"));
-tree.insert(15, new CustomObj("sixshop", "www.sixshop.com/"));
-tree.insert(17, new CustomObj("sabangnet", "www.sabangnet.co.kr/"));
-tree.insert(16, new CustomObj("compuzone", "www.compuzone.co.kr"));
-tree.insert(12, new CustomObj("brunch", "brunch.co.kr"));
-tree.insert(13, new CustomObj("jaewook", "jaewook.net"));
+tree.insert(new CustomObj(2,"My github", "github.com/HeechanYang"));
+tree.insert(new CustomObj(3,"Js lib repo", "github.com/structure-js/datastructure"));
+tree.insert(new CustomObj(1,"Naver", "www.naver.com"));
+tree.insert(new CustomObj(4,"Google", "www.google.com"));
+tree.insert(new CustomObj(5,"Daum", "www.daum.net"));
+tree.insert(new CustomObj(8,"11번가", "www.11st.com"));
+tree.insert(new CustomObj(9,"wikipedia", "www.wikipedia.com"));
+tree.insert(new CustomObj(10,"My blog", "heechanyang.github.io"));
+tree.insert(new CustomObj(11,"firstmall", "www.firstmall.kr"));
+tree.insert(new CustomObj(20,"wix", "ko.wix.com"));
+tree.insert(new CustomObj(15,"sixshop", "www.sixshop.com/"));
+tree.insert(new CustomObj(17,"sabangnet", "www.sabangnet.co.kr/"));
+tree.insert(new CustomObj(16,"compuzone", "www.compuzone.co.kr"));
+tree.insert(new CustomObj(12,"brunch", "brunch.co.kr"));
+tree.insert(new CustomObj(13,"jaewook", "jaewook.net"));
+
+console.log("tree.root.key.value : " + tree.root.key.value);
+console.log("tree.root.key : ");
+console.log(tree.root.key);
+console.log("tree.getMax() : " + tree.getMax());
+console.log("tree.getMin() : " + tree.getMin());
+console.log("tree.size : " + tree.size);
 ```
 #### result
 ```
-tree.root.key : 10
-tree.root.value : 
-CustomObj { alias: 'My blog', value: 'heechanyang.github.io' }
-tree.getMax() : 20
-tree.getMin() : 1
+tree.root.key.value : heechanyang.github.io
+tree.root.key : 
+CustomObj { key: 10, alias: 'My blog', value: 'heechanyang.github.io' }
+tree.getMax() : [object Object]
+tree.getMin() : [object Object]
 tree.size : 15
 ```
