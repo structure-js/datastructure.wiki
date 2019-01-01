@@ -50,8 +50,9 @@ stack.size() : 6
 
 Then it would be like this.
 
-[Image1]
-
+<img src="https://github.com/structure-js/images/blob/master/Stack/1_after_push.png" width=100% height=100% />
+<br />
+<p align="center"> [Image 1] </p>
 ### Next, Let's `pop` each values.
 
 ```js
@@ -74,3 +75,9 @@ console.log("stack.size() : " + stack.size());
 stack.top() : 1
 stack.size() : 2
 ```
+
+Then, It would be like this
+
+<img src="https://github.com/structure-js/images/blob/master/Stack/2_after_pop.png" width=100% height=100% />
+<br />
+<p align="center"> [Image 1] </p>
