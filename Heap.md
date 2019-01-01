@@ -1,5 +1,13 @@
 > Heap is a special Tree-based data structure in which the tree is a complete binary tree. Generally, Heaps can be of two types
 
+## Time Complexity
+
+|action|time|
+|------|---|
+|find-top|O(_log n_)|
+|delete-top|O(_log n_)|
+|Insertion|O(_log n_)|
+
 ## Properties
 - list
 - compare
